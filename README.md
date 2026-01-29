@@ -6,6 +6,6 @@ Sources :\
 
 Every codes will have author field filled up. If your code is in here and you don't want it shared dm me on discord.
 
-Discord : katsu_.maki\
+Discord : usbloadergx\
 \
 I am not Responsible if you get BANNED from any Network such as Pretendo or Splatfestival.
