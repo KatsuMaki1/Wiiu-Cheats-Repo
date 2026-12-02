@@ -69,4 +69,14 @@ D0000000 DEADCAFE</code>
         <comment/>
         <enabled>false</enabled>
     </entry>
+    <entry name="Alien Invasion Auto Wave">
+        <code>#0BA0A594 38600000
+0BA0A594 38600001</code>
+        <codeInputType>Cheat Code</codeInputType>
+        <authors>???</authors>
+        <raw_assembly>false</raw_assembly>
+        <assembly_ram_write>true</assembly_ram_write>
+        <comment/>
+        <enabled>false</enabled>
+    </entry>
 </codes>
